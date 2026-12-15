@@ -1,0 +1,48 @@
+# Win＋H の音声入力で、文字になった後に置き換える言葉（1行に「左→右」で1組）。
+# 日本語専用の文字起こしは英語の名前をカタカナや小文字で書くので、ここで直す。
+# 保存すれば次に話したときから効く（再起動は要らない）。先頭が # の行は無視される。
+# 英字の言葉（左が英字だけの組）は、大文字・小文字を問わず単語ごとに置き換える。
+
+# 英語の名前（カタカナ → 英字）
+クロードコード→Claude Code
+クロード→Claude
+ギットハブ→GitHub
+ウインドウズ→Windows
+ウィンドウズ→Windows
+グーグルコラボ→Google Colab
+グーグルコラブ→Google Colab
+グーグル→Google
+チャットジーピーティー→ChatGPT
+スーパーベース→Supabase
+ネットリファイ→Netlify
+バーセル→Vercel
+
+# 言い方の揺れ
+スプレットシート→スプレッドシート
+リポジとり→リポジトリ
+リポジトリー→リポジトリ
+
+# 英字の大文字・小文字
+llm→LLM
+gpu→GPU
+cpu→CPU
+ai→AI
+api→API
+ok→OK
+pc→PC
+md→MD
+mcp→MCP
+url→URL
+id→ID
+csv→CSV
+pdf→PDF
+lp→LP
+hp→HP
+ui→UI
+sns→SNS
+gpt→GPT
+iphone→iPhone
+github→GitHub
+windows→Windows
+google→Google
+claude→Claude

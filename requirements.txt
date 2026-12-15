@@ -1,0 +1,6 @@
+# 2026-12-02 時点でこの PC（Python 3.13.5）に入っている版
+numpy==2.4.4
+sounddevice==0.5.6
+requests==2.32.4
+scipy==1.17.1
+pyperclip==1.11.0

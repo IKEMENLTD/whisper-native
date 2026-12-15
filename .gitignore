@@ -1,0 +1,29 @@
+# 入れるものだけを書く方式（重いモデル・コンパイラ・録音・記録は入れない）
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/docs/
+!/scripts/
+!/voice-input-keeper.py
+!/start-server.cmd
+!/start-server-hidden.vbs
+!/stop-voice-input.cmd
+!/よく使う言葉.txt
+!/文字起こしの部品.txt
+!/言い換え.txt
+
+# 日本語専用の部品を呼ぶ受け渡し役（C）。作った exe と DLL は GitHub の Release から取る
+!/asr-worker/
+/asr-worker/bin/
+
+# Win＋H の本体
+!/mic-button/
+/mic-button/recordings/
+/mic-button/__pycache__/
+/mic-button/*.log
+/mic-button/probe_log*.txt
+/mic-button/asr_hotwords.txt
+/mic-button/start-auto-dictate.vbs
+/mic-button/stop-auto-dictate.cmd
